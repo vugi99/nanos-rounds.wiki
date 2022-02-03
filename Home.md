@@ -2,5 +2,5 @@
 
 # [Framework functions](https://github.com/vugi99/nanos-rounds/wiki/Framework-functions)
 # [Server events](https://github.com/vugi99/nanos-rounds/wiki/Server-events)
-# [Server Global Variables]()
+# [Server Global Variables](https://github.com/vugi99/nanos-rounds/wiki/Server-Global-Variables)
 # [Shared stored values on players]()
