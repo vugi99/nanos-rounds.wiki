@@ -1,0 +1,14 @@
+## PLAYERS_JOINED
+* All the players that joined and that are still there
+
+## WAITING_PLAYERS
+* All the waiting players
+
+## PLAYERS_REMAINING
+* All the players remaining in the current round
+
+## TEAMS_PLAYERS[team_number]
+* The players in the teams
+
+## ROUND_RUNNING
+* Is the round is running
