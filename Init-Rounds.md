@@ -8,12 +8,12 @@ INIT_ROUNDS(ROUNDS_TBL)
 # ROUNDS_TBL Keys
 #### When you want to disable something use "CODE" like this ROUND_START_CONDITION = {"CODE"}
 
-### - ROUND_TYPE
+## - ROUND_TYPE
 #### Required
 * BASIC
 * TEAMS
 
-### - ROUND_TEAMS
+## - ROUND_TEAMS
 #### Required when ROUND_TYPE is TEAMS
 * A table like this, there is nothing to put in the tables for now, this one is to have 2 teams
 ```
@@ -23,48 +23,48 @@ INIT_ROUNDS(ROUNDS_TBL)
     },
 ```
 
-### - ROUND_START_CONDITION
+## - ROUND_START_CONDITION
 #### Required
 * {PLAYERS_NB, number}
 
-### - ROUND_END_CONDITION
+## - ROUND_END_CONDITION
 #### Required
 * {REMAINING_PLAYERS, number}
 * {REMAINING_PLAYERS_IN_TEAM, {team_1_number, team_2_number, ...}} - Only when teams
 
-### - SPAWN_POSSESS
+## - SPAWN_POSSESS
 #### Required
 * {"CAMERA"}
 * {"CHARACTER", {Character params after location and rotation, param2, param3}}
 
-### - SPAWNING
+## - SPAWNING
 #### Required
 * {"SPAWNS", {{Vector(), Rotator()}, {Vector(), Rotator()}, ...}}
 * {"RANDOM_SPAWNS", {{Vector(), Rotator()}, {Vector(), Rotator()}, ...}}
 * {"TEAM_SPAWNS", {{Team 1 spawns, {Vector(), Rotator()}, ...}, {Team 2 spawns, {Vector(), Rotator()}, ...}, ...}} - only when teams
 
-### - WAITING_ACTION
+## - WAITING_ACTION
 #### Required
 * {"FREECAM"}
 * {"SPECTATE_REMAINING_PLAYERS"} - will only spec players in the same team when there is teams
 
-### - PLAYER_OUT_CONDITION
+## - PLAYER_OUT_CONDITION
 #### Required
 * {"DEATH"}
 
-### - PLAYER_OUT_ACTION
+## - PLAYER_OUT_ACTION
 #### Required
 * {"RESPAWN"}
 * {"WAITING"}
 
-### - ROUNDS_INTERVAL_ms
+## - ROUNDS_INTERVAL_ms
 #### Not required
 * time_ms - how many time between rounds, when a game ended, after how many time it will start again
 
-### - MAX_PLAYERS
+## - MAX_PLAYERS
 #### Not required
 * max_players_number - the framework will kick players if there is already too much of them on the server
 
-### - CAN_JOIN_DURING_ROUND
+## - CAN_JOIN_DURING_ROUND
 #### Not required
 * can_join - can players join the game when it has started, can be true or false
