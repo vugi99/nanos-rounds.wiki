@@ -1,15 +1,15 @@
-### RoundEnding() - Right before the round ends
+## RoundEnding() - Right before the round ends
 
-### RoundStart() - After the round started
+## RoundStart() - After the round started
 
-### RoundPlayerSpawned(ply)
+## RoundPlayerSpawned(ply)
 * ply : the player that spawned
 
-### RoundPlayerOut(ply) - Also called when Out Action is "RESPAWN", called before the PLAYER_OUT_ACTION
+## RoundPlayerOut(ply) - Also called when Out Action is "RESPAWN", called before the PLAYER_OUT_ACTION
 * ply : the player that should be out of the round
 
-### RoundPlayerWaiting(ply)
+## RoundPlayerWaiting(ply)
 * ply : the player that waits
 
-### RoundPlayerJoined(ply) - Use this to replace Player Spawn event
+## RoundPlayerJoined(ply) - Use this to replace Player Spawn event
 * ply : the player that joined
