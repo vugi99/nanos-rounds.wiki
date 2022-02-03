@@ -10,8 +10,8 @@ INIT_ROUNDS(ROUNDS_TBL)
 
 ## - ROUND_TYPE
 #### Required
-* BASIC
-* TEAMS
+* "BASIC"
+* "TEAMS"
 
 ## - ROUND_TEAMS
 #### Required when ROUND_TYPE is TEAMS
@@ -25,12 +25,12 @@ INIT_ROUNDS(ROUNDS_TBL)
 
 ## - ROUND_START_CONDITION
 #### Required
-* {PLAYERS_NB, number}
+* {"PLAYERS_NB", number}
 
 ## - ROUND_END_CONDITION
 #### Required
-* {REMAINING_PLAYERS, number}
-* {REMAINING_PLAYERS_IN_TEAM, {team_1_number, team_2_number, ...}} - Only when teams
+* {"REMAINING_PLAYERS", number}
+* {"REMAINING_PLAYERS_IN_TEAM", {team_1_number, team_2_number, ...}} - Only when teams
 
 ## - SPAWN_POSSESS
 #### Required
