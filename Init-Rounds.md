@@ -1,8 +1,14 @@
 
 ```
+-- Server
 Package.RequirePackage("rounds")
 
 INIT_ROUNDS(ROUNDS_TBL)
+
+
+
+-- Client
+Package.RequirePackage("rounds")
 ```
 
 # ROUNDS_TBL Keys
