@@ -5,15 +5,18 @@
 ## RoundPlayerSpawned(ply)
 * ply : the player that spawned
 
-## RoundPlayerOut(ply) - Also called when Out Action is "RESPAWN", called before the PLAYER_OUT_ACTION
+## RoundPlayerOut(ply)
+### Also called when Out Action is "RESPAWN", called before the PLAYER_OUT_ACTION
 * ply : the player that should be out of the round
 
 ## RoundPlayerWaiting(ply)
 * ply : the player that waits
 
-## RoundPlayerJoined(ply) - Use this to replace Player Spawn event
+## RoundPlayerJoined(ply)
+### Use this to replace Player Spawn event
 * ply : the player that joined
 
-## RoundPlayerOutDeath(char, ...) - Use this to replace Character Death event, called before the character gets destroyed, only called when PLAYER_OUT_CONDITION is DEATH
+## RoundPlayerOutDeath(char, ...)
+### Use this to replace Character Death event, called before the character gets destroyed, only called when PLAYER_OUT_CONDITION is DEATH
 * char : the character that died
 * ... : other death params
