@@ -8,14 +8,14 @@
 #### Returns true on success
 
 ### WaitingAction(ply)
-### - INTERNAL : Do the waiting action on a player
+### INTERNAL : Do the waiting action on a player
 
 ## GetSpawn(team)
 * team : optional team param to get spawn for a team
 #### Returns a spawn
 
 ## SpawnPlayer(ply, respawn)
-### - Spawn the player
+### Spawn the player
 * ply : the player to spawn
 * respawn : internal param when he is respawned (won't remove the character)
 #### Returns true on success
@@ -27,7 +27,7 @@
 #### Returns true if the end condition is met
 
 ## RoundsPlayerOut(ply)
-### - Player gets out of the round (will call PLAYER_OUT_ACTION)
+### Player gets out of the round (will call PLAYER_OUT_ACTION)
 
 ## HandlePlayerJoin(ply, more_joining) - INTERNAL
 
