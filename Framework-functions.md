@@ -1,7 +1,8 @@
 ## RoundEnd() - call this to end the round
 #### Returns true on success
 
-## RESET_SPAWNS_TABLE() - INTERNAL : reset the cached spawns (when someone spawns, the spawn where he spawned is removed from the cache, when there is 0 spawns remaining, the cache is rebuilt)
+## RESET_SPAWNS_TABLE()
+### - INTERNAL : reset the cached spawns (when someone spawns, the spawn where he spawned is removed from the cache, when there is 0 spawns remaining, the cache is rebuilt)
 
 ## RoundStart() - call this to start the round
 #### Returns true on success
