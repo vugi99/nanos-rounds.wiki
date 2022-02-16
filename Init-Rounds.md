@@ -42,6 +42,7 @@ Package.RequirePackage("rounds")
 #### Required
 * {"CAMERA"}
 * {"CHARACTER", {Character params after location and rotation, param2, param3}}
+* {"TRANSLATE_CAMERA", {Translate Params after location or rotation}}
 
 ## - SPAWNING
 #### Required
