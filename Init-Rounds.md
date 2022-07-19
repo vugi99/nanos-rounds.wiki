@@ -24,7 +24,7 @@ Package.RequirePackage("rounds")
 * {"AUTO_BALANCED", {
         {},
         {},
-}} - two teams
+} - two teams
 
 ## - ROUND_START_CONDITION
 #### Required
