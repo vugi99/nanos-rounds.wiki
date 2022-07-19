@@ -21,13 +21,10 @@ Package.RequirePackage("rounds")
 
 ## - ROUND_TEAMS
 #### Required when ROUND_TYPE is TEAMS
-* A table like this, there is nothing to put in the tables for now, this one is to have 2 teams
-```
-{
+* {"AUTO_BALANCED", {
         {},
         {},
-    },
-```
+}} - two teams
 
 ## - ROUND_START_CONDITION
 #### Required
