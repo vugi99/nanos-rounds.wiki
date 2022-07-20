@@ -20,3 +20,8 @@
 ### Use this to replace Character Death event, called before the character gets destroyed, only called when PLAYER_OUT_CONDITION is DEATH
 * char : the character that died
 * ... : other death params
+
+## LobbyStarted()
+
+## LobbyEnding()
+### Called right before the round start condition and round start function (pass the teams in during this event)
