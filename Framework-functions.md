@@ -7,6 +7,12 @@
 ## RoundStart() - call this to start the round
 #### Returns true on success
 
+## LobbyStart()
+#### Returns true on success
+
+## LobbyEnd()
+#### Returns true on success
+
 ### WaitingAction(ply)
 ### INTERNAL : Do the waiting action on a player
 
