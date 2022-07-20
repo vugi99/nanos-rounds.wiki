@@ -72,3 +72,7 @@ Package.RequirePackage("rounds")
 ## - CAN_JOIN_DURING_ROUND
 #### Not required
 * can_join - can players join the game when it has started, can be true or false
+
+## - LOBBY_CONFIG
+#### Not required
+* {time_ms}
