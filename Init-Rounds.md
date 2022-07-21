@@ -76,3 +76,7 @@ Package.RequirePackage("rounds")
 ## - LOBBY_CONFIG
 #### Not required
 * {time_ms}
+
+## - OVERRIDE_LOAD_EVENT
+#### Not required
+* {Event_Name} - the event that the gamemode will call when the package is reloaded
