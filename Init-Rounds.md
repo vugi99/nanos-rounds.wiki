@@ -25,6 +25,7 @@ Package.RequirePackage("rounds")
         {},
         {},
 } - two teams
+* {"PASSED_TEAMS"} - pass the teams into the TEAMS_FOR_THIS_ROUND during the ROUND_PASS_TEAMS event
 
 ## - ROUND_START_CONDITION
 #### Required
