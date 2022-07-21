@@ -24,4 +24,7 @@
 ## LobbyStarted()
 
 ## LobbyEnding()
-### Called right before the round start condition and round start function (pass the teams in during this event)
+### Called right before the round start condition and round start function
+
+## ROUND_PASS_TEAMS()
+### Pass the teams in that event example : TEAMS_FOR_THIS_ROUND = { {ply1}, {ply2} }
