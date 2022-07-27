@@ -37,3 +37,4 @@
 
 ## HandlePlayerJoin(ply, more_joining) - INTERNAL
 
+## GenerateTeamsTables()
