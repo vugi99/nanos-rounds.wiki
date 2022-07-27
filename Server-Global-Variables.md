@@ -12,3 +12,5 @@
 
 ## ROUND_RUNNING
 * Is the round is running
+
+## TEAMS_FOR_THIS_ROUND
