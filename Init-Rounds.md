@@ -24,8 +24,11 @@ Package.RequirePackage("rounds")
 * {"AUTO_BALANCED", {
         {},
         {},
-} - two teams
-* {"PASSED_TEAMS", fallback_to_autobalanced_when_nothing_passed} - pass the teams into the TEAMS_FOR_THIS_ROUND during the ROUND_PASS_TEAMS event
+}} - two teams
+* {"PASSED_TEAMS", {
+        {},
+        {},
+}} (for fallback to Auto Balanced), fallback_to_autobalanced_when_nothing_passed} - pass the teams into the TEAMS_FOR_THIS_ROUND during the ROUND_PASS_TEAMS event
 
 ## - ROUND_START_CONDITION
 #### Required
