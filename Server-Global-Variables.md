@@ -17,3 +17,6 @@
 
 ## LOBBY_TIMEOUT
 * Do not touch this variable, just use it to check if lobby is started
+
+## ROUND_RESTART_TIMEOUT
+* Do not touch this variable, just use it to check if you are in intermission
