@@ -21,14 +21,15 @@ Package.RequirePackage("rounds")
 
 ## - ROUND_TEAMS
 #### Required when ROUND_TYPE is TEAMS
-* {"AUTO_BALANCED", {
+* {"AUTO_BALANCED", when_generated, {
         {},
         {},
 }} - two teams
-* {"PASSED_TEAMS", {
+* {"PASSED_TEAMS", when_generated, {
         {},
         {},
 }} (for fallback to Auto Balanced), fallback_to_autobalanced_when_nothing_passed} - pass the teams into the TEAMS_FOR_THIS_ROUND during the ROUND_PASS_TEAMS event
+* when_generated : "ROUNDSTART_GENERATION" (Default) or "LOBBYSTART_GENERATION"
 
 ## - ROUND_START_CONDITION
 #### Required
