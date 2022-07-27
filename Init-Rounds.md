@@ -86,3 +86,7 @@ Package.RequirePackage("rounds")
 ## - OVERRIDE_LOAD_EVENT
 #### Not required
 * {Event_Name} - the event that the gamemode will call when the package is reloaded
+
+## - ROUNDS_DEBUG
+#### Not required
+* debug : print events called by the framework
