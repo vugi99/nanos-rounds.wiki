@@ -14,3 +14,6 @@
 * Is the round is running
 
 ## TEAMS_FOR_THIS_ROUND
+
+## LOBBY_TIMEOUT
+* Do not touch this variable, just use it to check if lobby is started
