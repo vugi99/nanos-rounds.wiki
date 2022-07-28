@@ -52,6 +52,7 @@ Package.RequirePackage("rounds")
 * {"SPAWNS", {{Vector(), Rotator()}, {Vector(), Rotator()}, ...}, when_spawn}
 * {"RANDOM_SPAWNS", {{Vector(), Rotator()}, {Vector(), Rotator()}, ...}, when_spawn}
 * {"TEAM_SPAWNS", {{Team 1 spawns, {Vector(), Rotator()}, ...}, {Team 2 spawns, {Vector(), Rotator()}, ...}, ...}, when_spawn} - only when teams
+* when_spawn : "ROUNDSTART_SPAWN" (Default) or "LOBBYSTART_SPAWN"
 
 ## - WAITING_ACTION
 #### Required
