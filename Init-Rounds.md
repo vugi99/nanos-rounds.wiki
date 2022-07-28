@@ -56,7 +56,7 @@ Package.RequirePackage("rounds")
 ## - WAITING_ACTION
 #### Required
 * {"FREECAM"}
-* {"SPECTATE_REMAINING_PLAYERS"} - will only spec players in the same team when there is teams
+* {"SPECTATE_REMAINING_PLAYERS", can_spec_other_teams}
 
 ## - PLAYER_OUT_CONDITION
 #### Required
