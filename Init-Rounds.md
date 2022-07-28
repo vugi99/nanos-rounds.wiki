@@ -49,9 +49,9 @@ Package.RequirePackage("rounds")
 
 ## - SPAWNING
 #### Required
-* {"SPAWNS", {{Vector(), Rotator()}, {Vector(), Rotator()}, ...}}
-* {"RANDOM_SPAWNS", {{Vector(), Rotator()}, {Vector(), Rotator()}, ...}}
-* {"TEAM_SPAWNS", {{Team 1 spawns, {Vector(), Rotator()}, ...}, {Team 2 spawns, {Vector(), Rotator()}, ...}, ...}} - only when teams
+* {"SPAWNS", {{Vector(), Rotator()}, {Vector(), Rotator()}, ...}, when_spawn}
+* {"RANDOM_SPAWNS", {{Vector(), Rotator()}, {Vector(), Rotator()}, ...}, when_spawn}
+* {"TEAM_SPAWNS", {{Team 1 spawns, {Vector(), Rotator()}, ...}, {Team 2 spawns, {Vector(), Rotator()}, ...}, ...}, when_spawn} - only when teams
 
 ## - WAITING_ACTION
 #### Required
