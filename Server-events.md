@@ -17,7 +17,7 @@
 * ply : the player that joined
 
 ## RoundPlayerOutDeath(char, ...)
-### Use this to replace Character Death event, called before the character gets destroyed, only called when PLAYER_OUT_CONDITION is DEATH
+### Use this to replace Character Death event, called before the character gets destroyed, only called when PLAYER_OUT_CONDITION is DEATH, called before the out_timeout_ms delay
 * char : the character that died
 * ... : other death params
 
