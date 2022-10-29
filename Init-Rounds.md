@@ -61,7 +61,7 @@ Package.RequirePackage("rounds")
 
 ## - PLAYER_OUT_CONDITION
 #### Required
-* {"DEATH"}
+* {"DEATH", out_timeout_ms} (out_timeout_ms = 0 by default)
 
 ## - PLAYER_OUT_ACTION
 #### Required
