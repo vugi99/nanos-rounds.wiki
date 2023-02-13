@@ -1,14 +1,6 @@
 
 ```
--- Server
-Package.RequirePackage("rounds")
-
-INIT_ROUNDS(ROUNDS_TBL)
-
-
-
--- Client
-Package.RequirePackage("rounds")
+Add it in packages_requirements of your package
 ```
 
 # ROUNDS_TBL Keys
