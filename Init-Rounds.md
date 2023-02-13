@@ -1,6 +1,7 @@
 
 ```
 Add it in packages_requirements of your package
+Or Use Server.LoadPackage("rounds")
 ```
 
 # ROUNDS_TBL Keys
