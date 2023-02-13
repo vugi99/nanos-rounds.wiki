@@ -1,6 +1,6 @@
 
 ```
-Add it in packages_requirements of your package
+Add it in packages_requirements of your package "rounds"
 Or Use Server.LoadPackage("rounds")
 ```
 
