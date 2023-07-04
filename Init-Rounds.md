@@ -4,6 +4,10 @@ Add it in packages_requirements of your package "rounds"
 Or Use Server.LoadPackage("rounds")
 ```
 
+```lua
+INIT_ROUNDS(ROUNDS_TBL)
+```
+
 # ROUNDS_TBL Keys
 #### When you want to disable something use "CODE" like this ROUND_START_CONDITION = {"CODE"}
 
