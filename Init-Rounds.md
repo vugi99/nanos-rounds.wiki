@@ -26,7 +26,7 @@ INIT_ROUNDS(ROUNDS_TBL)
         {},
         {},
 }} (for fallback to Auto Balanced), fallback_to_autobalanced_when_nothing_passed} - pass the teams into the TEAMS_FOR_THIS_ROUND during the ROUND_PASS_TEAMS event
-* {"CODE_BALANCED_TEAMS", when_generated, teams_count_func}
+* {"CODE_BALANCED_TEAMS", when_generated, teams_count_func} - if counts passed are higher than player count then last teams aren't full, if counts passed are lower, some players won't start the round
 * when_generated : "ROUNDSTART_GENERATION" (Default) or "LOBBYSTART_GENERATION"
 * teams_count_func : function() return teams_counts end (teams_counts : {2, 3} 2 players in team 1, 3 players in team 2)
 
