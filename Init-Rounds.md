@@ -88,3 +88,7 @@ INIT_ROUNDS(ROUNDS_TBL)
 ## - ROUNDS_DEBUG
 #### Not required
 * debug : print events called by the framework
+
+## - VBOTS_CONFIG
+#### Not required
+* {"FILL", max_bots_fill}
