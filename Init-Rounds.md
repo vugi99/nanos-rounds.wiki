@@ -36,9 +36,9 @@ INIT_ROUNDS(ROUNDS_TBL)
 
 ## - ROUND_END_CONDITION
 #### Required
-* {"REMAINING_PLAYERS", number}
-* {"REMAINING_PLAYERS_IN_TEAM", {team_1_number, team_2_number, ...}} - Only when teams
-* {"REMAINING_TEAMS", number_of_teams_remaining} - only when teams (example 1, if one team remains then the round ends)
+* {"REMAINING_PLAYERS", number, count_bots}
+* {"REMAINING_PLAYERS_IN_TEAM", {team_1_number, team_2_number, ...}, count_bots} - Only when teams
+* {"REMAINING_TEAMS", number_of_teams_remaining, count_bots} - only when teams (example 1, if one team remains then the round ends)
 
 ## - SPAWN_POSSESS
 #### Required
