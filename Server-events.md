@@ -1,5 +1,7 @@
 ## RoundEnding() - Right before the round ends
 
+## RoundEnded() - After the round ended, (before checking to start new round)
+
 ## RoundStarting() - Right before round start logic
 
 ## RoundStart() - After the round started
