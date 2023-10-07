@@ -4,13 +4,13 @@
 ## RESET_SPAWNS_TABLE()
 ### INTERNAL : reset the cached spawns (when someone spawns, the spawn where he spawned is removed from the cache, when there is 0 spawns remaining, the cache is rebuilt)
 
-## RoundStart() - call this to start the round
+## RoundStart(sleeping) - call this to start the round
 #### Returns true on success
 
 ## LobbyStart()
 #### Returns true on success
 
-## LobbyEnd()
+## LobbyEnd(sleeping)
 #### Returns true on success
 
 ### WaitingAction(ply)
