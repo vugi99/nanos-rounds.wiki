@@ -17,7 +17,7 @@ INIT_ROUNDS(ROUNDS_TBL)
 * "TEAMS"
 * "PERSISTENT_TEAMS"
 
-* PERSISTENT_TEAMS is keeping the same teams between rounds, if you want, you can modify TEAMS_PLAYERS table correctly to swap players or whole teams in RoundEnding event. Teams are generated when the framework comes back from sleep, if you want to generate new ones, call GenerateTeamsTables() (In RoundStarting event when sleeping is false)
+* PERSISTENT_TEAMS is keeping the same teams between rounds, if you want, you can modify TEAMS_PLAYERS table correctly to swap players or whole teams in RoundEnding or RoundStarting event, or whatever you like. Teams are generated when the framework comes back from sleep, if you want to generate new ones, call GenerateTeamsTables() (In RoundStarting event when sleeping is false)
 
 ## - ROUND_TEAMS
 #### Required when ROUND_TYPE is TEAMS
