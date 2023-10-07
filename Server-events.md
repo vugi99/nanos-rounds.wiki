@@ -2,9 +2,11 @@
 
 ## RoundEnded() - After the round ended, (before checking to start new round)
 
-## RoundStarting() - Right before round start logic
+## RoundStarting(sleeping) - Right before round start logic
+* sleeping : does the framework was sleeping before starting lobby or round
 
-## RoundStart() - After the round started
+## RoundStart(sleeping) - After the round started
+* sleeping : does the framework was sleeping before starting lobby or round
 
 ## RoundPlayerSpawned(ply)
 * ply : the player that spawned
@@ -25,9 +27,14 @@
 * char : the character that died
 * ... : other death params
 
-## LobbyStarted()
+## LobbyStarting(sleeping)
+* sleeping : does the framework was sleeping before starting lobby
 
-## LobbyEnding()
+## LobbyStarted(sleeping)
+* sleeping : does the framework was sleeping before starting lobby
+
+## LobbyEnding(sleeping)
+* sleeping : does the framework was sleeping before starting lobby
 ### Called right before the round start condition and round start function
 
 ## ROUND_PASS_TEAMS()
