@@ -40,6 +40,7 @@
 ## HandlePlayerJoin(ply, more_joining) - INTERNAL
 
 ## GenerateTeamsTables()
+### Call this to regenerate teams tables (useful for PERSISTENT_TEAMS, call it in RoundStarting event when sleeping is false)
 
 ## PlayerEnterTeam(ply)
 
