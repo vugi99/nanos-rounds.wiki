@@ -5,12 +5,14 @@
 ### INTERNAL : reset the cached spawns (when someone spawns, the spawn where he spawned is removed from the cache, when there is 0 spawns remaining, the cache is rebuilt)
 
 ## RoundStart(sleeping) - call this to start the round
+* sleeping : INTERNAL (used to pass the sleeping state from LobbyStart in case the framework woke up there)
 #### Returns true on success
 
 ## LobbyStart()
 #### Returns true on success
 
 ## LobbyEnd(sleeping)
+* sleeping : INTERNAL (used to pass the sleeping state from LobbyStart)
 #### Returns true on success
 
 ### WaitingAction(ply)
