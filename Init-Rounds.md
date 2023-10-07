@@ -16,7 +16,8 @@ INIT_ROUNDS(ROUNDS_TBL)
 * "BASIC"
 * "TEAMS"
 * "PERSISTENT_TEAMS"
-#### PERSISTENT_TEAMS are keeping the same teams between rounds, if you want, you can modify TEAMS_PLAYERS table correctly to swap players or whole teams in RoundEnding event
+
+* PERSISTENT_TEAMS is keeping the same teams between rounds, if you want, you can modify TEAMS_PLAYERS table correctly to swap players or whole teams in RoundEnding event
 
 ## - ROUND_TEAMS
 #### Required when ROUND_TYPE is TEAMS
