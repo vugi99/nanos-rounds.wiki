@@ -1,5 +1,7 @@
 ## RoundEnding() - Right before the round ends
 
+## RoundStarting() - Right before round start logic
+
 ## RoundStart() - After the round started
 
 ## RoundPlayerSpawned(ply)
