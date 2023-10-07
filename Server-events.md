@@ -32,3 +32,6 @@
 
 ## ROUND_PASS_TEAMS()
 ### Pass the teams in that event example : TEAMS_FOR_THIS_ROUND = { {ply1}, {ply2} }
+
+## Rounds_Sleeping(sleeping)
+### When the variable gets changed, this means the framework is going to sleep or if it is waking up
