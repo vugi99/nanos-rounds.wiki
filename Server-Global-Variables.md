@@ -20,3 +20,6 @@
 
 ## ROUND_RESTART_TIMEOUT
 * Do not touch this variable, just use it to check if you are in intermission
+
+## ROUNDS_SLEEPING
+* boolean, if the framework is hibernating (waiting for the round start to be triggered)
