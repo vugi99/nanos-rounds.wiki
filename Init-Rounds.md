@@ -93,4 +93,5 @@ INIT_ROUNDS(ROUNDS_TBL)
 
 ## - VBOTS_CONFIG
 #### Not required
-* {"FILL", max_bots_fill}
+* {"FILL", max_bots_fill, separate_from_players}
+* separate_from_players : Won't count them in end conditions or in the MAX_PLAYERS limit when they join
