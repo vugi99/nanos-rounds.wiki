@@ -75,3 +75,6 @@ What is called after package gets loaded, use overwrite load event thing to dela
 
 ## Random_Reorder_Table(tbl)
 * Same as shuffle but supports tables with number indexes containing holes, it is just filling holes then reordering it randomly.
+
+## GetTeamConfigValueWBool(team, key)
+Same as GetTeamConfigValue but returns : config, is_team_config
