@@ -106,11 +106,15 @@ Can contain those fields :
 * WAITING_ACTION
 * PLAYER_OUT_CONDITION
 * PLAYER_OUT_ACTION
+
 Format : {
 {team 1 config}, {team 2 config} ...
 }
+
 Use this to make custom config for each team
+
 Settings there are privilegied compared to the ones accessible from the general ROUNDS_CONFIG table, but you can still put a general SPAWN_POSSESS in there without specifying the same thing for each team
+
 Example : 
 ```
 INIT_ROUNDS({
