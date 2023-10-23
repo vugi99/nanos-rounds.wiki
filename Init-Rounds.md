@@ -97,3 +97,50 @@ INIT_ROUNDS(ROUNDS_TBL)
 ## - VBOTS_CONFIG
 #### Not required
 * {"FILL", max_bots_fill}
+
+## - PER_TEAM_CONFIG
+#### Not required
+Can contain those fields : 
+* SPAWN_POSSESS
+* SPAWNING
+* WAITING_ACTION
+* PLAYER_OUT_CONDITION
+* PLAYER_OUT_ACTION
+Format : {
+{team 1 config}, {team 2 config} ...
+}
+Use this to make custom config for each team
+Settings there are privilegied compared to the ones accessible from the general ROUNDS_CONFIG table, but you can still put a general SPAWN_POSSESS in there without specifying the same thing for each team
+Example : 
+```
+INIT_ROUNDS({
+    ROUND_TYPE = "TEAMS",
+    ROUND_TEAMS = {"CODE_BALANCED_TEAMS", "ROUNDSTART_GENERATION", function()
+        local horde_managers_c = math.ceil(Player.Count()/Horde_Manager_For_X_Players)
+        return {horde_managers_c, Player.Count()-horde_managers_c}
+    end},
+    ROUND_START_CONDITION = {"PLAYERS_NB", 2},
+    ROUND_END_CONDITION = {"REMAINING_TEAMS", 1},
+    ROUNDS_INTERVAL_ms = 20000,
+    CAN_JOIN_DURING_ROUND = false,
+    ROUNDS_DEBUG = TH_Debug,
+
+
+    PLAYER_OUT_ACTION = {"WAITING"},
+
+    PER_TEAM_CONFIG = {
+        {
+            SPAWN_POSSESS = {"TRANSLATE_CAMERA", {2, 1}},
+            SPAWNING = {"RANDOM_SPAWNS", {{Vector(-5000, 0, 1000), Rotator(-90, 0, 0)}}, "ROUNDSTART_SPAWN"},
+            WAITING_ACTION = {"SPECTATE_REMAINING_PLAYERS", false},
+            PLAYER_OUT_CONDITION = {"CODE"},
+        },
+        {
+            SPAWN_POSSESS = {"CHARACTER"},
+            SPAWNING = {"RANDOM_SPAWNS", {{Vector(5000, 0, 100), Rotator()}, {Vector(5000, 200, 100), Rotator()}, {Vector(5000, 400, 100), Rotator()}, {Vector(5000, 600, 100), Rotator()}}, "ROUNDSTART_SPAWN"},
+            WAITING_ACTION = {"SPECTATE_REMAINING_PLAYERS", false},
+            PLAYER_OUT_CONDITION = {"DEATH", 2500},
+        },
+    },
+})
+```
