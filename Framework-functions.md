@@ -55,6 +55,13 @@
 * key_to_check : is something like ROUNDSTART_SPAWN or LOBBYSTART_SPAWN
 Makes people spawn depending on rounds config values and PER_TEAM_CONFIG stuff
 
+## PackageLoadFunc()
+What is called after package gets loaded, use overwrite load event thing to delay that call
+
+## HandlePlayerDestroy(ply)
+
+
+
 # Shared functions
 
 ## GetTeamConfigValue(team, key)
