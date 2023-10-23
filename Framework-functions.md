@@ -1,3 +1,5 @@
+# Server functions
+
 ## RoundEnd() - call this to end the round
 #### Returns true on success
 
@@ -45,3 +47,20 @@
 ## PlayerEnterTeam(ply)
 
 ## SpawnEveryone()
+
+## RoundsBotsJoin()
+* Make bots join according to rounds config
+
+# Shared functions
+
+## GetTeamConfigValue(team, key)
+* Gets correct config key for a team, team can be nil (Using PER_TEAM_CONFIG or what's globally available in the ROUNDS_CONFIG table, PER_TEAM_CONFIG is privilegied if the key exists there according to the team)
+
+## shuffle_table_w_number_indexes(tbl)
+* Reorder table that has number indexes without holes
+
+## TableRandomIndexes(tbl)
+* Returns a table like that {3, 2, 1, 5, 4}, values represent indexes present in the original table, only works for tables with number indexes
+
+## Random_Reorder_Table(tbl)
+* Same as shuffle but supports tables with number indexes containing holes, it is just filling holes then reordering it randomly.
