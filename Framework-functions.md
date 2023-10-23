@@ -51,6 +51,10 @@
 ## RoundsBotsJoin()
 * Make bots join according to rounds config
 
+## FirstSpawningLogic(key_to_check)
+* key_to_check : is something like ROUNDSTART_SPAWN or LOBBYSTART_SPAWN
+Makes people spawn depending on rounds config values and PER_TEAM_CONFIG stuff
+
 # Shared functions
 
 ## GetTeamConfigValue(team, key)
