@@ -17,7 +17,7 @@
 * sleeping : INTERNAL (used to pass the sleeping state from LobbyStart)
 #### Returns true on success
 
-### WaitingAction(ply)
+### WaitingAction(ply, team)
 ### INTERNAL : Do the waiting action on a player
 
 ## GetSpawn(team)
