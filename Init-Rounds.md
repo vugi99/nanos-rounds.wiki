@@ -56,7 +56,7 @@ INIT_ROUNDS(ROUNDS_TBL)
 * when_spawn : "ROUNDSTART_SPAWN" (Default) or "LOBBYSTART_SPAWN"
 
 ## - WAITING_ACTION
-#### Required
+#### Required - Even with PER_TEAM_CONFIG for players joining that won't have assigned teams
 * {"FREECAM"}
 * {"SPECTATE_REMAINING_PLAYERS", can_spec_other_teams}
 
